@@ -29,7 +29,7 @@ make grade
 | Lab4 | 125 |
 
 Lab2 = `tests/userprog` 66 + `tests/userprog/no-vm` 1 + `tests/filesys/base` 13；
-Lab3 = 上述 67 + `tests/vm` 34 + `filesys/base` 13；
+Lab3 = `tests/userprog` 66 + `tests/vm` 34 + `filesys/base` 13（Lab3 不包含 `no-vm`）；
 Lab4 = `tests/userprog` 66 + `filesys/base` 13 + `filesys/extended` 46。
 
 ## 并行与超时

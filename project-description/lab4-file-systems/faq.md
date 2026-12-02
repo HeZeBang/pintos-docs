@@ -13,4 +13,4 @@ extended 测试共用 `tmp.dsk`，必须串行：`make -j1 check`。
 这些是 extended 的边界用例；需要检查目录项和引用计数。
 
 **可以不做 buffer cache 吗？**
-功能上可以先不做，但评分包含 cache 和性能相关用例，建议实现。
+不可以。Buffer cache 是 Project 4 的正式要求（上限 64 个扇区，write-behind、淘汰和 read-ahead），评分也包含这部分。
