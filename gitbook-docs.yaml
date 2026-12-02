@@ -1,0 +1,14 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+
+site:
+  title: 操作系统课程 · PintOS Labs
+  structure:
+    - type: space
+      key: space-pintos-labs
+      title: 操作系统课程 · PintOS Labs
+      path: pintos-labs
+      default: true
+      content:
+        directory: ./
+        language: zh
