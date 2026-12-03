@@ -13,10 +13,10 @@ scheduling), file systems, transactions, and distributed system basics.
 ```text
 Lectures      Week 1-12; Tue & Thu, 10:15-11:55, 1A-106 SIST
 Office Hours  殷树:       Office 1A-504A SIST, Thu. 9:00-10:00 or make an appointment in advance
-              毛宸炀:      1B-106 SIST, Fri. 18:00-19:00
-              黄一凡:      1B-401 SIST, Thu. 21:00-22:00
-Recitations   1D-106 SIST, Tue. 19:50-21:20
-Code Check    After project due, 1D-108 SIST, Thu. 19:30-21:00; group order announced in class
+              贺泽邦:      1B-203 SIST, By appointment
+              李彦浩:      1B-501 SIST, By appointment
+Recitations   TBD, please follow the activities on Piazza
+Code Check    TBD, please follow the activities on Piazza
 Discussions   Please post discussions, notes or issues on Piazza
 Lab access    Lingke platform; Gitea at http://10.15.29.22:3000
 ```
@@ -29,50 +29,40 @@ PintOS 实验环境运行在课程 Lingke 平台上。每个 Lab 有独立的 Gi
 
 ## Schedule
 
-> 2025 Fall schedule from the course page. Weekly coverage may change with class progress;
-> always keep up with the reading assignments.
+> 2026 Fall. Week 1 starts **2026-09-14**; week 16 starts **2026-12-28**.
+> Lecture dates below assume the usual Tue/Thu slots. Project deadlines come from Piazza;
+> midterm and final exam times are TBD. Weekly coverage may change with class progress.
 
 | Week | Date | Topic | PintOS / Due |
 |---|---|---|---|
-| 1 | 09-16 | Intro to CS130, Special Lecture 1 | Project 0: team up due Oct. 12 |
-| 1 | 09-18 | Overview | |
-| 2 | 09-23 | Basic OS Concepts (process, thread, address space, dual-mode) | |
-| 2 | 09-25 | Basic OS Concepts (continued) | |
-| 2 | 09-28 | Basic OS Concepts (continued) | |
-| 3 | 09-30 | Holiday | |
-| 3 | 10-02 | Holiday | |
-| 4 | 10-07 | Holiday | |
-| 4 | 10-09 | Concurrency 1: processes, Special Lecture 2 | |
-| 5 | 10-14 | Concurrency 2: threads | Project 1 due Oct. 29 |
-| 5 | Tutorial | VM introduction & debugging with GDB | |
-| 5 | 10-16 | Concurrency 3: synchronization 1 | |
-| 6 | 10-21 | Concurrency 4: synchronization 2 | |
-| 6 | Tutorial | Project 1 introduction | |
-| 6 | 10-23 | Concurrency 5: synchronization 3 | |
-| 7 | 10-28 | Concurrency 6: synchronization 4 | |
-| 7 | Tutorial | — | |
-| 7 | 10-30 | Concurrency 7: scheduling | |
-| 8 | 11-04 | Memory Management 1: address translation | Project 2 due Nov. 19 |
-| 8 | Tutorial | — | |
-| 8 | 11-06 | **Midterm Exam** (open book, no computers) | |
-| 9 | 11-11 | Memory Management 2: address translation & caching | |
-| 9 | Tutorial | Midterm exam review | |
-| 9 | 11-13 | Memory Management 3: caching & demand paging | |
-| 10 | 11-18 | Memory Management 4: demand paging | |
-| 10 | Tutorial | — | |
-| 10 | 11-20 | Persistent Storage 1: storage devices | Project 3 due Dec. 10 |
-| 11 | 11-25 | Persistent Storage 2: disk scheduling & file systems | |
-| 11 | Tutorial | — | |
-| 11 | 11-27 | Persistent Storage 3: file systems | |
-| 12 | 12-02 | Persistent Storage 4: efficient DNN checkpointing to persistent memory | |
-| 12 | Tutorial | — | |
-| 12 | 12-04 | — | |
-| 13 | 12-09 | — | Project 4 due Dec. 31; additional challenge |
-| 13 | Tutorial | — | |
-| 13 | 12-11 | — | |
-| 16 | 12-30 | **Final Exam** (open book, no computers) | |
-
----
+| 1 | 09-15 | Intro to CS130, Special Lecture 1 | Project 0: team up (TBD) |
+| 1 | 09-17 | Overview | |
+| 2 | 09-22 | Basic OS Concepts (process, thread, address space, dual-mode) | |
+| 2 | 09-24 | Basic OS Concepts (continued) | |
+| 3 | 09-29 | Basic OS Concepts (continued) | |
+| 3 | 10-01 | Holiday (National Day, subject to school calendar) | |
+| 4 | 10-06 | Holiday (National Day, subject to school calendar) | |
+| 4 | 10-08 | Concurrency 1: processes, Special Lecture 2 | |
+| 5 | 10-13 | Concurrency 2: threads | |
+| 5 | 10-15 | Concurrency 3: synchronization 1 | |
+| 6 | 10-20 | Concurrency 4: synchronization 2 | |
+| 6 | 10-22 | Concurrency 5: synchronization 3 | Project 1 due 2026-10-24（具体时间见 Piazza） |
+| 7 | 10-27 | Concurrency 6: synchronization 4 | |
+| 7 | 10-29 | Concurrency 7: scheduling | |
+| 8 | 11-03 | Memory Management 1: address translation | |
+| 8 | TBD | **Midterm Exam**（日期/时间 TBD） | |
+| 9 | 11-10 | Memory Management 2: address translation & caching | |
+| 9 | 11-12 | Memory Management 3: caching & demand paging | |
+| 10 | 11-17 | Memory Management 4: demand paging | |
+| 10 | 11-19 | Persistent Storage 1: storage devices | |
+| 11 | 11-24 | Persistent Storage 2: disk scheduling & file systems | |
+| 11 | 11-26 | Persistent Storage 3: file systems | Project 2 due 2026-11-27 23:59 |
+| 12 | 12-01 | Persistent Storage 4 | |
+| 12 | 12-03 | Tutorial / review | |
+| 13 | 12-08 | — | |
+| 13 | 12-10 | — | Project 3 due 2026-12-20（tentative） |
+| 16 | TBD | **Final Exam**（日期/时间 TBD） | |
+| 16 | 12-31 | — | Project 4 due 2027-01-03 |
 
 ## Staff
 
@@ -86,8 +76,8 @@ Office: 1A-504A SIST
 
 | Name | Email | Office |
 |---|---|---|
-| 毛宸炀 | <maochy2022@shanghaitech.edu.cn> | 1B-106 SIST |
-| 黄一凡 | <huangyf2022@shanghaitech.edu.cn> | 1B-401 SIST |
+| 贺泽邦 | <hezb2023@shanghaitech.edu.cn> | 1B-203 SIST, By appointment |
+| 李彦浩 | <liyh2025@shanghaitech.edu.cn> | 1B-501 SIST, By appointment |
 
 ---
 
