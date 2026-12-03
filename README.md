@@ -30,39 +30,36 @@ PintOS 实验环境运行在课程 Lingke 平台上。每个 Lab 有独立的 Gi
 ## Schedule
 
 > 2026 Fall. Week 1 starts **2026-09-14**; week 16 starts **2026-12-28**.
-> Lecture dates below assume the usual Tue/Thu slots. Project deadlines come from Piazza;
-> midterm and final exam times are TBD. Weekly coverage may change with class progress.
+> 每周合并为一行；日期按周二/周四排，具体调整以课堂/Piazza 为准。
 
-| Week | Date | Topic | PintOS / Due |
-|---|---|---|---|
-| 1 | 09-15 | Intro to CS130, Special Lecture 1 | Project 0: team up (TBD) |
-| 1 | 09-17 | Overview | |
-| 2 | 09-22 | Basic OS Concepts (process, thread, address space, dual-mode) | |
-| 2 | 09-24 | Basic OS Concepts (continued) | |
-| 3 | 09-29 | Basic OS Concepts (continued) | |
-| 3 | 10-01 | Holiday (National Day, subject to school calendar) | |
-| 4 | 10-06 | Holiday (National Day, subject to school calendar) | |
-| 4 | 10-08 | Concurrency 1: processes, Special Lecture 2 | |
-| 5 | 10-13 | Concurrency 2: threads | |
-| 5 | 10-15 | Concurrency 3: synchronization 1 | |
-| 6 | 10-20 | Concurrency 4: synchronization 2 | |
-| 6 | 10-22 | Concurrency 5: synchronization 3 | Project 1 due 2026-10-24（具体时间见 Piazza） |
-| 7 | 10-27 | Concurrency 6: synchronization 4 | |
-| 7 | 10-29 | Concurrency 7: scheduling | |
-| 8 | 11-03 | Memory Management 1: address translation | |
-| 8 | TBD | **Midterm Exam**（日期/时间 TBD） | |
-| 9 | 11-10 | Memory Management 2: address translation & caching | |
-| 9 | 11-12 | Memory Management 3: caching & demand paging | |
-| 10 | 11-17 | Memory Management 4: demand paging | |
-| 10 | 11-19 | Persistent Storage 1: storage devices | |
-| 11 | 11-24 | Persistent Storage 2: disk scheduling & file systems | |
-| 11 | 11-26 | Persistent Storage 3: file systems | Project 2 due 2026-11-27 23:59 |
-| 12 | 12-01 | Persistent Storage 4 | |
-| 12 | 12-03 | Tutorial / review | |
-| 13 | 12-08 | — | |
-| 13 | 12-10 | — | Project 3 due 2026-12-20（tentative） |
-| 16 | TBD | **Final Exam**（日期/时间 TBD） | |
-| 16 | 12-31 | — | Project 4 due 2027-01-03 |
+| Week | Date | Topic |
+|---|---|---|
+| 1 | 09-15<br>09-17 | Intro to CS130, Special Lecture 1<br>Overview |
+| 2 | 09-22<br>09-24 | Basic OS Concepts (process, thread, address space, dual-mode)<br>Basic OS Concepts (continued) |
+| 3 | 09-29<br>10-01 | Basic OS Concepts (continued)<br>Holiday (National Day, subject to school calendar) |
+| 4 | 10-06<br>10-08 | Holiday (National Day, subject to school calendar)<br>Concurrency 1: processes, Special Lecture 2 |
+| 5 | 10-13<br>10-15 | Concurrency 2: threads<br>Concurrency 3: synchronization 1 |
+| 6 | 10-20<br>10-22 | Concurrency 4: synchronization 2<br>Concurrency 5: synchronization 3 |
+| 7 | 10-27<br>10-29 | Concurrency 6: synchronization 4<br>Concurrency 7: scheduling |
+| 8 | 11-03<br>TBD | Memory Management 1: address translation<br>**Midterm Exam**（日期/时间 TBD） |
+| 9 | 11-10<br>11-12 | Memory Management 2: address translation & caching<br>Memory Management 3: caching & demand paging |
+| 10 | 11-17<br>11-19 | Memory Management 4: demand paging<br>Persistent Storage 1: storage devices |
+| 11 | 11-24<br>11-26 | Persistent Storage 2: disk scheduling & file systems<br>Persistent Storage 3: file systems |
+| 12 | 12-01<br>12-03 | Persistent Storage 4<br>Tutorial / review |
+| 13 | 12-08<br>12-10 | —<br>— |
+| 16 | TBD | **Final Exam**（日期/时间 TBD） |
+
+### Key dates
+
+| Item | Date / Deadline |
+|---|---|
+| Project 0: team up | TBD |
+| Project 1 | 2026-10-24（具体时间见 Piazza） |
+| Project 2 | 2026-11-27 23:59 |
+| Project 3 | 2026-12-20（tentative） |
+| Project 4 | 2027-01-03 |
+| Midterm Exam | TBD |
+| Final Exam | TBD |
 
 ## Staff
 
