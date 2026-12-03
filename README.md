@@ -12,60 +12,128 @@ scheduling), file systems, transactions, and distributed system basics.
 
 ```text
 Lectures      Week 1-12; Tue & Thu, 10:15-11:55, 1A-106 SIST
-Office Hours  殷树:       Office 1A-504A SIST, Thu. 9:00-10:00 or make an appointment in advance
-              贺泽邦:      1B-203 SIST, By appointment
-              李彦浩:      1B-501 SIST, By appointment
+Office Hours  Shu Yin:     Office 1A-504A SIST, Thu. 9:00-10:00 or by appointment
+              Zebang He:   1B-203 SIST, By appointment
+              Yanhao Li:   1B-501 SIST, By appointment
 Recitations   TBD, please follow the activities on Piazza
 Code Check    TBD, please follow the activities on Piazza
 Discussions   Please post discussions, notes or issues on Piazza
 Lab access    Lingke platform; Gitea at http://10.15.29.22:3000
 ```
 
-PintOS 实验环境运行在课程 Lingke 平台上。每个 Lab 有独立的 Gitea 仓库；第一次进入虚拟机后执行
-`lab-setup` 即可把仓库 clone 到 `~/pintos`。详细步骤见
-[Environment Setup](getting-started/environment-setup.md)。
+The PintOS labs run on the course Lingke platform. Each lab has its own Gitea repository; after
+logging into the lab VM for the first time, run `lab-setup` to clone your repository into `~/pintos`.
+See [Environment Setup](getting-started/environment-setup.md) for details.
 
 ---
 
 ## Schedule
 
-> 2026 Fall. Week 1 starts **2026-09-14**; week 16 starts **2026-12-28**.
-> 每周合并为一行；日期按周二/周四排，具体调整以课堂/Piazza 为准。
+<table>
+  <thead>
+    <tr>
+      <th>Week</th>
+      <th>Date</th>
+      <th>Topic</th>
+      <th>Project</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>09-15<br>09-17</td>
+      <td>Intro to CS130, Special Lecture 1<br>Overview</td>
+      <td rowspan="6"><strong>Project 1: Threads</strong><br>Due 2026-10-24<br><em>see Piazza for the exact time</em></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>09-22<br>09-24</td>
+      <td>Basic OS Concepts (process, thread, address space, dual-mode)<br>Basic OS Concepts (continued)</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>09-29<br>10-01</td>
+      <td>Basic OS Concepts (continued)<br>Holiday (National Day, subject to the school calendar)</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>10-06<br>10-08</td>
+      <td>Holiday (National Day, subject to the school calendar)<br>Concurrency 1: processes, Special Lecture 2</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>10-13<br>10-15</td>
+      <td>Concurrency 2: threads<br>Concurrency 3: synchronization 1</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>10-20<br>10-22</td>
+      <td>Concurrency 4: synchronization 2<br>Concurrency 5: synchronization 3</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>10-27<br>10-29</td>
+      <td>Concurrency 6: synchronization 4<br>Concurrency 7: scheduling</td>
+      <td rowspan="5"><strong>Project 2: User Programs</strong><br>Due 2026-11-27 23:59</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>11-03<br>TBD</td>
+      <td>Memory Management 1: address translation<br><strong>Midterm Exam</strong> (date and time TBD)</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>11-10<br>11-12</td>
+      <td>Memory Management 2: address translation and caching<br>Memory Management 3: caching and demand paging</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>11-17<br>11-19</td>
+      <td>Memory Management 4: demand paging<br>Persistent Storage 1: storage devices</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>11-24<br>11-26</td>
+      <td>Persistent Storage 2: disk scheduling and file systems<br>Persistent Storage 3: file systems</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>12-01<br>12-03</td>
+      <td>Persistent Storage 4<br>Tutorial / review</td>
+      <td rowspan="5"><strong>Project 3: Virtual Memory</strong><br>Due 2026-12-20 (tentative)<br><br><strong>Project 4: File Systems</strong><br>Due 2027-01-03</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>12-08<br>12-10</td>
+      <td>—<br>—</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>12-15<br>12-17</td>
+      <td>—<br>—</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>12-22<br>12-24</td>
+      <td>—<br>—</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>TBD</td>
+      <td><strong>Final Exam</strong> (date and time TBD)</td>
+    </tr>
+  </tbody>
+</table>
 
-| Week | Date | Topic |
-|---|---|---|
-| 1 | 09-15<br>09-17 | Intro to CS130, Special Lecture 1<br>Overview |
-| 2 | 09-22<br>09-24 | Basic OS Concepts (process, thread, address space, dual-mode)<br>Basic OS Concepts (continued) |
-| 3 | 09-29<br>10-01 | Basic OS Concepts (continued)<br>Holiday (National Day, subject to school calendar) |
-| 4 | 10-06<br>10-08 | Holiday (National Day, subject to school calendar)<br>Concurrency 1: processes, Special Lecture 2 |
-| 5 | 10-13<br>10-15 | Concurrency 2: threads<br>Concurrency 3: synchronization 1 |
-| 6 | 10-20<br>10-22 | Concurrency 4: synchronization 2<br>Concurrency 5: synchronization 3 |
-| 7 | 10-27<br>10-29 | Concurrency 6: synchronization 4<br>Concurrency 7: scheduling |
-| 8 | 11-03<br>TBD | Memory Management 1: address translation<br>**Midterm Exam**（日期/时间 TBD） |
-| 9 | 11-10<br>11-12 | Memory Management 2: address translation & caching<br>Memory Management 3: caching & demand paging |
-| 10 | 11-17<br>11-19 | Memory Management 4: demand paging<br>Persistent Storage 1: storage devices |
-| 11 | 11-24<br>11-26 | Persistent Storage 2: disk scheduling & file systems<br>Persistent Storage 3: file systems |
-| 12 | 12-01<br>12-03 | Persistent Storage 4<br>Tutorial / review |
-| 13 | 12-08<br>12-10 | —<br>— |
-| 16 | TBD | **Final Exam**（日期/时间 TBD） |
+Project 0 (team-up) is TBD; see Piazza.
 
-### Key dates
-
-| Item | Date / Deadline |
-|---|---|
-| Project 0: team up | TBD |
-| Project 1 | 2026-10-24（具体时间见 Piazza） |
-| Project 2 | 2026-11-27 23:59 |
-| Project 3 | 2026-12-20（tentative） |
-| Project 4 | 2027-01-03 |
-| Midterm Exam | TBD |
-| Final Exam | TBD |
+---
 
 ## Staff
 
 ### Instructor
 
-**殷树 (Shu Yin)** — <yinshu@shanghaitech.edu.cn>
+**Shu Yin** — <yinshu@shanghaitech.edu.cn>
 
 Office: 1A-504A SIST
 
@@ -73,8 +141,8 @@ Office: 1A-504A SIST
 
 | Name | Email | Office |
 |---|---|---|
-| 贺泽邦 | <hezb2023@shanghaitech.edu.cn> | 1B-203 SIST, By appointment |
-| 李彦浩 | <liyh2025@shanghaitech.edu.cn> | 1B-501 SIST, By appointment |
+| Zebang He | <hezb2023@shanghaitech.edu.cn> | 1B-203 SIST, By appointment |
+| Yanhao Li | <liyh2025@shanghaitech.edu.cn> | 1B-501 SIST, By appointment |
 
 ---
 
